@@ -65,8 +65,8 @@ def load_data():
         df['연도'] = yr
         return df
 
-    d24 = parse('/home/claude/dashboard/2024년_안전화_판매량.xlsx', '2024')
-    d25 = parse('/home/claude/dashboard/2025년_안전화_판매량.xlsx', '2025')
+    d24 = parse('2024년_안전화_판매량.xlsx', '2024')
+    d25 = parse('2025년_안전화_판매량.xlsx', '2025')
     return d24, d25
 
 @st.cache_data
